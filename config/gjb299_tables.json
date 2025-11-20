@@ -1,0 +1,31 @@
+
+{
+    "ENV_FACTORS": {
+        "GB": 1.0,
+        "GF": 2.0,
+        "GM": 4.0,
+        "NS": 4.0,
+        "NU": 10.0,
+        "AIC": 4.0,
+        "AIF": 5.0,
+        "AUC": 5.0,
+        "AUF": 8.0,
+        "SF": 0.5,
+        "MF": 10.0,
+        "ML": 30.0
+    },
+    "QUALITY_FACTORS": {
+        "JANTXV": 0.1,
+        "JANTX": 0.5,
+        "JAN": 1.0,
+        "LOWER": 3.0,
+        "COMMERCIAL": 10.0
+    },
+    "RESISTOR_FACTORS": {
+        "BASE_TEMP_ACTIVATION_ENERGY": 50.0,
+        "STRESS_SCALE": 2.0
+    },
+    "CAPACITOR_FACTORS": {
+        "BASE_TEMP_ACTIVATION_ENERGY": 20.0
+    }
+}

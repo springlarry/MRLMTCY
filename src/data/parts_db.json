@@ -1,0 +1,48 @@
+
+{
+    "RC0402JR-0710KL": {
+        "type": "Resistor",
+        "description": "RES SMD 10K OHM 5% 1/16W 0402",
+        "params": {
+            "resistance_ohms": 10000,
+            "power_rated": 0.0625,
+            "type_factor": "Film"
+        }
+    },
+    "RC0603JR-071KL": {
+        "type": "Resistor",
+        "description": "RES SMD 1K OHM 5% 1/10W 0603",
+        "params": {
+            "resistance_ohms": 1000,
+            "power_rated": 0.1,
+            "type_factor": "Film"
+        }
+    },
+    "CC0603KRX7R9BB104": {
+        "type": "Capacitor",
+        "description": "CAP CER 0.1UF 50V X7R 0603",
+        "params": {
+            "capacitance_farad": 1e-7,
+            "voltage_rated": 50,
+            "type_factor": "Ceramic"
+        }
+    },
+    "SN74HC00N": {
+        "type": "Microcircuit",
+        "description": "IC GATE NAND 4CH 2-INP 14DIP",
+        "params": {
+            "num_gates": 4,
+            "num_pins": 14,
+            "package_type": "DIP"
+        }
+    },
+    "STM32F103C8T6": {
+        "type": "Microcircuit",
+        "description": "MCU 32BIT 64KB FLASH 48LQFP",
+        "params": {
+            "num_gates": 50000,
+            "num_pins": 48,
+            "package_type": "QFP"
+        }
+    }
+}
